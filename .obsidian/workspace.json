@@ -11,10 +11,14 @@
             "id": "ebee838e03981898",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Characters/NPC/Виктор Кремер.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "title": "Виктор Кремер"
             }
           }
         ]
@@ -49,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "живой",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -70,7 +74,8 @@
               "title": "Закладки"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -90,6 +95,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Characters/NPC/Виктор Кремер.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -99,7 +105,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Обратные ссылки"
+              "title": "Обратные ссылки для Виктор Кремер"
             }
           },
           {
@@ -108,11 +114,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Characters/NPC/Виктор Кремер.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Исходящие ссылки"
+              "title": "Исходящие ссылки из Виктор Кремер"
             }
           },
           {
@@ -150,12 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Characters/NPC/Виктор Кремер.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Структура"
+              "title": "Структура Виктор Кремер"
             }
           }
         ]
@@ -178,16 +186,21 @@
   },
   "active": "ebee838e03981898",
   "lastOpenFiles": [
-    "Без названия.base",
-    "Worldbuilding/Factions",
-    "Worldbuilding/Races",
-    "Worldbuilding/Religions",
-    "Worldbuilding/History",
-    "Worldbuilding/Factions",
-    "Plot/Quests",
-    "Characters/Players",
-    "Characters/NPC",
-    "Plot",
-    "Sessions"
+    "Meta/Templates/NPC.md",
+    "Characters/NPC/Виктор Кремер.md",
+    "Meta/Templates/Faction.md",
+    "Meta/Templates/NPC.md.md",
+    "Квест_название.md",
+    "Characters/Без названия.base",
+    "Useful links.md",
+    "Meta/Templates",
+    "Meta",
+    "Plot/Hooks",
+    "Worldbuilding/Economic/Wallet",
+    "Worldbuilding/Races/Goliath",
+    "Worldbuilding/Races/Tiflings",
+    "Worldbuilding/Races/Humans",
+    "FAQ",
+    "Worldbuilding/Races/Gnomes"
   ]
 }

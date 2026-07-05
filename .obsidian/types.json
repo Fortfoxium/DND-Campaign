@@ -1,0 +1,15 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "type": "multitext",
+    "race": "multitext",
+    "Статы": "number",
+    "Сфера деятельности": "multitext",
+    "Тип фракции": "multitext",
+    "Распространение": "multitext",
+    "Языки": "multitext",
+    "Характер": "multitext"
+  }
+}
