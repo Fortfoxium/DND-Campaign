@@ -10,6 +10,17 @@
     "Тип фракции": "multitext",
     "Распространение": "multitext",
     "Языки": "multitext",
-    "Характер": "multitext"
+    "Характер": "multitext",
+    "Мировозрение": "multitext",
+    "Лидер": "multitext",
+    "Возраст": "number",
+    "Пол": "multitext",
+    "Роль NPC": "multitext",
+    "Класс опасности": "multitext",
+    "Мировоззрение": "multitext",
+    "Чувства": "multitext",
+    "Заклинания": "multitext",
+    "Класс": "multitext",
+    "Скорость": "number"
   }
 }
