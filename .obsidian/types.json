@@ -21,6 +21,10 @@
     "Чувства": "multitext",
     "Заклинания": "multitext",
     "Класс": "multitext",
-    "Скорость": "number"
+    "Скорость": "number",
+    "Тип": "multitext",
+    "status": "multitext",
+    "Статус": "multitext",
+    "Вид": "multitext"
   }
 }
