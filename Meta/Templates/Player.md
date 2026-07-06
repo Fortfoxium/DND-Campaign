@@ -11,13 +11,8 @@ alignment: КН
 hp_max: 32
 ac: 12
 passive_perception: 14
-inspiration: false
+Вдохновение: false
 factions:
-  - Коллегия Оккультизма
-  - Арфисты
-tags:
-  - pc
-  - campaign-1
 ---
 
 # 👤 Персонаж: [Имя Персонажа]
