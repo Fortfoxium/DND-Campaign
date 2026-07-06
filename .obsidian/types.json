@@ -25,6 +25,8 @@
     "Тип": "multitext",
     "status": "multitext",
     "Статус": "multitext",
-    "Вид": "multitext"
+    "Вид": "multitext",
+    "Фракция": "multitext",
+    "Деньги": "number"
   }
 }
