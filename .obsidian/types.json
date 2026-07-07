@@ -27,6 +27,8 @@
     "Статус": "multitext",
     "Вид": "multitext",
     "Фракция": "multitext",
-    "Деньги": "number"
+    "Деньги": "number",
+    "Игрок": "multitext",
+    "Region": "multitext"
   }
 }

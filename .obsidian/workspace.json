@@ -13,12 +13,40 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Useful links.md",
+                "file": "Characters/Players/Симон.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Useful links"
+              "title": "Симон"
+            }
+          },
+          {
+            "id": "f990fd30ec905f5d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Characters/Players/Ульфгар Рудагор.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ульфгар Рудагор"
+            }
+          },
+          {
+            "id": "72c1b32f9a4d36f4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Characters/Players/Шин.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Шин"
             }
           }
         ]
@@ -54,7 +82,7 @@
               "type": "search",
               "state": {
                 "query": "",
-                "matchingCase": false,
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -164,13 +192,23 @@
               "icon": "lucide-list",
               "title": "Структура Виктор Кремер"
             }
+          },
+          {
+            "id": "811677ba68d5177c",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -180,46 +218,47 @@
       "daily-notes:Сегодняшняя заметка": false,
       "templates:Вставить шаблон": false,
       "command-palette:Открыть палитру команд": false,
-      "bases:Создать новую базу": false
+      "bases:Создать новую базу": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
   "active": "ebee838e03981898",
   "lastOpenFiles": [
-    "Worldbuilding/Towns/Без названия 1.md",
-    "Worldbuilding/Religions/Без названия.md",
-    "Worldbuilding/Races/Tiflings/Без названия.md",
-    "Worldbuilding/Races/Orks/Без названия.md",
-    "Worldbuilding/Races/Humans/Без названия.md",
-    "Worldbuilding/Races/Halflings/Без названия.md",
-    "Worldbuilding/Races/Goliath/Без названия.md",
-    "Worldbuilding/Races/Gnomes/Без названия.md",
-    "Worldbuilding/Races/Elfs/Без названия.md",
-    "Worldbuilding/Races/Dwarfs/Без названия.md",
-    "Worldbuilding/Magic/Без названия.md",
-    "Worldbuilding/History/Без названия.md",
-    "Worldbuilding/Geography/Без названия.md",
-    "Worldbuilding/Factions/Без названия.md",
-    "Worldbuilding/Economic/Wallet/Без названия.md",
-    "Worldbuilding/Economic/Traders/Без названия.md",
-    "Sessions/Logs/Без названия.md",
-    "Plot/Quests/Без названия.md",
-    "Plot/Hooks/Без названия.md",
-    "Plot/Arcs/Без названия.md",
+    "Characters/Players/Даниэла Бредберри.md",
+    "Characters/Players/Симон.md",
+    "Characters/NPC/Маркус Антолио.md",
+    "Characters/Players/Фенрис.md",
+    "Characters/Players/Шин.md",
+    "Meta/Logs/Сессия 4.md",
+    "Worldbuilding/Regions/Герцогство Луридон/Towns/Верфи Валентиса/Верфи Валентиса.md",
+    "Worldbuilding/Regions/Герцогство Луридон/Towns/Верфи Валентиса",
+    "Worldbuilding/Regions/Герцогство Ниума/Towns/Усть-страж/Усть-страж.md",
+    "Worldbuilding/Regions/Герцогство Ниума/Towns/Усть-страж",
+    "Worldbuilding/Regions/Герцогство Сиитаунское/Towns/Шахты победы/Без названия.md",
+    "Worldbuilding/Regions/Герцогство Сиитаунское/Towns/Сиитаун/Без названия.md",
+    "Worldbuilding/Regions/Герцогство Сиитаунское/Towns/Шахты победы",
+    "Worldbuilding/Regions/Филдская провинция/Towns/Деревня Вингера/Деревня Вингера.md",
+    "Worldbuilding/Regions/Герцогство Сиитаунское/Towns/Сиитаун",
+    "Worldbuilding/Regions/Княжество Бордерское/Towns/Деревня Страхоморье/Деревня страхоморье.md",
+    "Worldbuilding/Regions/Филдская провинция/Towns/Деревня Вингера",
+    "Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Без названия.md",
+    "Worldbuilding/Regions/Княжество Бордерское/Towns/Деревня Страхоморье",
+    "Worldbuilding/Regions/Княжество Бордерское/Towns",
+    "Worldbuilding/Regions/Герцогство Сиитаунское/Towns",
+    "Worldbuilding/Regions/Герцогство Ниума/Towns",
+    "Worldbuilding/Regions/Герцогство Луридон/Towns",
+    "Meta/Templates/Town.md",
+    "NPC - Grey Shadows Leader.md",
     "Meta/Templates/Player.md",
     "Meta/Templates/NPC.md",
     "Meta/Templates/Faction.md",
+    "Jamal Khitrets.md",
     "Characters/Players/Ульфгар Рудагор.md",
+    "Worldbuilding/Religions/Без названия.md",
+    "Worldbuilding/Regions/Field Province.md",
     "Characters/NPC/Виктор Кремер.md",
-    "Worldbuilding/Events/Без названия.md",
-    "Worldbuilding/Towns",
-    "Factions",
-    "Characters/Без названия.base",
-    "Meta/Templates",
-    "Meta",
-    "Plot/Hooks",
-    "Worldbuilding/Economic/Wallet",
-    "Worldbuilding/Races/Goliath",
-    "Worldbuilding/Races/Tiflings",
-    "Worldbuilding/Races/Humans"
+    "Meta/Useful links.md",
+    "Worldbuilding/Races/Tiflings/Без названия.md",
+    "Worldbuilding/Races/Orks/Без названия.md"
   ]
 }
