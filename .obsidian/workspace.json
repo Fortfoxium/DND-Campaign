@@ -13,40 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Worldbuilding/History/Век старых обид.md",
+                "file": "Characters/NPC/Сэр Тобиас.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Век старых обид"
-            }
-          },
-          {
-            "id": "f990fd30ec905f5d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Characters/Players/Ульфгар Рудагор.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Ульфгар Рудагор"
-            }
-          },
-          {
-            "id": "72c1b32f9a4d36f4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Characters/Players/Шин.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Шин"
+              "title": "Сэр Тобиас"
             }
           }
         ]
@@ -122,17 +94,17 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Characters/NPC/Виктор Кремер.md",
+                "file": "Characters/NPC/Сэр Тобиас.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
                 "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               },
               "icon": "links-coming-in",
-              "title": "Обратные ссылки для Виктор Кремер"
+              "title": "Обратные ссылки для Сэр Тобиас"
             }
           },
           {
@@ -141,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Characters/NPC/Виктор Кремер.md",
+                "file": "Characters/NPC/Сэр Тобиас.md",
                 "linksCollapsed": false,
-                "unlinkedCollapsed": true
+                "unlinkedCollapsed": false
               },
               "icon": "links-going-out",
-              "title": "Исходящие ссылки из Виктор Кремер"
+              "title": "Исходящие ссылки из Сэр Тобиас"
             }
           },
           {
@@ -184,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Characters/NPC/Виктор Кремер.md",
+                "file": "Characters/NPC/Сэр Тобиас.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Структура Виктор Кремер"
+              "title": "Структура Сэр Тобиас"
             }
           },
           {
@@ -204,7 +176,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -224,41 +196,47 @@
   },
   "active": "ebee838e03981898",
   "lastOpenFiles": [
-    "Worldbuilding/History/Времена упокоений.md",
-    "Worldbuilding/History/Век старых обид.md",
-    "Worldbuilding/History/Времена",
-    "Worldbuilding/Geography/Без названия.md",
-    "Worldbuilding/Factions/Без названия.md",
-    "Worldbuilding/Events/Без названия.md",
-    "Worldbuilding/Economic/Wallet/Без названия.md",
-    "Worldbuilding/Economic/Traders/Без названия.md",
-    "Plot/Quests/Медвежья услуга.md",
-    "Plot/Hooks/Без названия.md",
+    "Characters/NPC/Сим.md",
+    "Characters/NPC/Мудрый Ась.md",
+    "Characters/NPC/Мартин.md",
     "Characters/NPC/Маркус Антолио.md",
-    "Meta/Logs/Сессия 4.md",
+    "Characters/NPC/Мария Фортес.md",
+    "Characters/NPC/Каспар Майер.md",
+    "Без имени.png",
+    "Characters/NPC/Сэр Тобиас.md",
+    "Characters/NPC/Громгол Серобородый.md",
+    "Characters/NPC/Греп.md",
+    "Characters/NPC/Гобо.md",
+    "Characters/NPC/Берграмм.md",
+    "Characters/NPC/Барон Фостер.md",
+    "Characters/NPC/Барон Освальд фон Герд.md",
+    "Pasted image 20260710154718.png",
+    "Pasted image 20260710154621.png",
+    "Pasted image 20260710153035.png",
     "Meta/Templates/Faction.md",
-    "Meta/Useful links.md",
-    "Meta/Advice.md",
     "Meta/Templates/Town.md",
-    "Meta/Templates/NPC.md",
-    "Meta/Templates/Player.md",
+    "Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Баронство Ашвинг.md",
+    "Characters/NPC/Тимми Фортес.md",
+    "Worldbuilding/Regions/Филдская провинция/Towns/Город Главноград/Город Главноград.md",
+    "Долго.md",
+    "Characters/NPC/Тортуз Манский.md",
+    "Characters/NPC/Элизабет Маарон.md",
+    "Барон.md",
+    "Characters/Players/Симон.md",
+    "Characters/Players/Ульфгар Рудагор.md",
+    "Characters/Players/Шин.md",
+    "Без названия.canvas",
+    "Pasted image 20260710114810.png",
+    "Pasted image 20260710114610.png",
+    "Worldbuilding/History/Времена",
     "Meta/Advice",
-    "Worldbuilding/History/Вековой упадок.md",
     "Worldbuilding/History/Вековой упадок",
-    "Worldbuilding/History/77-летняя северная война.md",
-    "Worldbuilding/Regions/Филдская провинция/Towns/Поселение лесных гномов/Поселение лесных гномов.md",
     "Worldbuilding/History/77 летняя война",
-    "Worldbuilding/Regions/Княжество Бордерское/Towns/Фортпост Голос Сталрока/Форпост Голос Сталрока.md",
     "Worldbuilding/Regions/Филдская провинция/Towns/Поселение лесных гномов",
     "Worldbuilding/Regions/Филдская провинция/Towns/Форпост Высокие башни Филда",
     "Worldbuilding/Regions/Филдская провинция/Towns/Форпост Валентис 1",
     "Worldbuilding/Regions/Филдская провинция/Towns/Деревня Кривоземье",
     "Worldbuilding/Regions/Филдская провинция/Towns/Город Главноград",
-    "Worldbuilding/History/Начало времён",
-    "Worldbuilding/History/Эпоха гнёта Драконов.md",
-    "Worldbuilding/Regions/Княжество Бордерское/Towns/Шахты Старых рудничков/Шахты Старых рудничков.md",
-    "Worldbuilding/Regions/Княжество Бордерское/Towns/Шахты Брайв/Шахты Брайв.md",
-    "Worldbuilding/Regions/Княжество Бордерское/Towns/Деревня Брайв/Деревня Брайв.md",
-    "Worldbuilding/Regions/Княжество Бордерское/Towns/Поселение Старые руднички/Поселение Старые руднички.md"
+    "Worldbuilding/History/Начало времён"
   ]
 }
