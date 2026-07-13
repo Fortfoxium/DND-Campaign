@@ -11,17 +11,42 @@
             "id": "ebee838e03981898",
             "type": "leaf",
             "state": {
+              "type": "image",
+              "state": {
+                "file": "Metainformation/Content/Без имени.png"
+              },
+              "icon": "lucide-image",
+              "title": "Без имени"
+            }
+          },
+          {
+            "id": "e6a7bb747059a972",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Metainformation/Content/Pasted image 20260710114610.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20260710114610"
+            }
+          },
+          {
+            "id": "f34a71ef73d5b82f",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
-                "file": "Characters/NPC/Сэр Тобиас.md",
+                "file": "World/Worldbuilding/Factions/Торговая гильдия Луридона.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Сэр Тобиас"
+              "title": "Торговая гильдия Луридона"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -113,12 +138,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Characters/NPC/Сэр Тобиас.md",
+                "file": "World/Characters/NPC/Барон Освальд фон Герд.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": false
               },
               "icon": "links-going-out",
-              "title": "Исходящие ссылки из Сэр Тобиас"
+              "title": "Исходящие ссылки из Барон Освальд фон Герд"
             }
           },
           {
@@ -128,8 +153,8 @@
               "type": "tag",
               "state": {
                 "sortOrder": "frequency",
-                "useHierarchy": true,
-                "showSearch": false,
+                "useHierarchy": false,
+                "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
@@ -143,8 +168,8 @@
               "type": "all-properties",
               "state": {
                 "sortOrder": "frequency",
-                "showSearch": false,
-                "searchQuery": ""
+                "showSearch": true,
+                "searchQuery": "Харак"
               },
               "icon": "lucide-archive",
               "title": "Все свойства"
@@ -176,7 +201,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -194,49 +219,54 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "ebee838e03981898",
+  "active": "f34a71ef73d5b82f",
   "lastOpenFiles": [
-    "Characters/NPC/Сим.md",
-    "Characters/NPC/Мудрый Ась.md",
-    "Characters/NPC/Мартин.md",
-    "Characters/NPC/Маркус Антолио.md",
-    "Characters/NPC/Мария Фортес.md",
-    "Characters/NPC/Каспар Майер.md",
-    "Без имени.png",
-    "Characters/NPC/Сэр Тобиас.md",
-    "Characters/NPC/Громгол Серобородый.md",
-    "Characters/NPC/Греп.md",
-    "Characters/NPC/Гобо.md",
-    "Characters/NPC/Берграмм.md",
-    "Characters/NPC/Барон Фостер.md",
-    "Characters/NPC/Барон Освальд фон Герд.md",
-    "Pasted image 20260710154718.png",
-    "Pasted image 20260710154621.png",
-    "Pasted image 20260710153035.png",
-    "Meta/Templates/Faction.md",
-    "Meta/Templates/Town.md",
-    "Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Баронство Ашвинг.md",
-    "Characters/NPC/Тимми Фортес.md",
-    "Worldbuilding/Regions/Филдская провинция/Towns/Город Главноград/Город Главноград.md",
-    "Долго.md",
-    "Characters/NPC/Тортуз Манский.md",
-    "Characters/NPC/Элизабет Маарон.md",
-    "Барон.md",
-    "Characters/Players/Симон.md",
-    "Characters/Players/Ульфгар Рудагор.md",
-    "Characters/Players/Шин.md",
+    "World/Worldbuilding/Factions/Ниума Шелкос.md",
+    "World/Worldbuilding/Factions/Торговая гильдия Луридона.md",
+    "World/Worldbuilding/Factions/Истинные сыны Ульдара.md",
+    "World/Characters/NPC/Барон Освальд фон Герд.md",
+    "World/Characters/NPC/Гобо.md",
+    "World/Characters/NPC/Вененум ан Лантан.md",
+    "World/Characters/NPC/Берграмм.md",
+    "World/Characters/NPC/Беллум ан Эруд луин.md",
+    "World/Characters/NPC/Барон Фостер.md",
+    "World/Characters/NPC/Тортуз Манский.md",
+    "Имя другого NPC.md",
+    "World/Characters/Players/Даниэла Бредберри.md",
+    "World/Characters/NPC/Сэр Тобиас.md",
+    "World/Characters/NPC/Сим.md",
+    "Metainformation/Meta/Templates/Player.md",
+    "World/Characters/NPC/Кармен ан Аймерсила.md",
+    "World/Characters/NPC/Герцог Сигизмунд Вельф.md",
+    "World/Characters/NPC/Каспар Майер.md",
+    "World/Characters/NPC/Мудрый Ась.md",
+    "Pasted image 20260713123108.png",
+    "Pasted image 20260713120530.png",
+    "Pasted image 20260713115809.png",
+    "Pasted image 20260713113909.png.~tmp",
+    "Pasted image 20260713113909.png",
+    "World/Worldbuilding/Religions/Сестринство шипа розы.md",
+    "Metainformation/Meta/Templates/NPC.md",
+    "World/Characters/NPC/Эша.md",
+    "World/Characters/Players/Миша 0.2.md",
+    "World/Worldbuilding/Regions/Герцогство Сиитаунское/Towns/Шахты победы/Шахты победы.md",
     "Без названия.canvas",
-    "Pasted image 20260710114810.png",
-    "Pasted image 20260710114610.png",
+    "Metainformation/Content/Без имени.png",
+    "Metainformation/Content/Pasted image 20260710154718.png",
+    "Metainformation/Content/Pasted image 20260710154621.png",
+    "Metainformation/Content/Pasted image 20260710153035.png",
+    "Metainformation/Content/Pasted image 20260710114810.png",
+    "Metainformation/Content/Pasted image 20260710114610.png",
+    "Metainformation/Content",
+    "Metainformation",
+    "World",
+    "World/Characters/NPC/Громгол Серобородый.md",
+    "World/Characters/NPC/Маркус Антолио.md",
     "Worldbuilding/History/Времена",
     "Meta/Advice",
     "Worldbuilding/History/Вековой упадок",
     "Worldbuilding/History/77 летняя война",
-    "Worldbuilding/Regions/Филдская провинция/Towns/Поселение лесных гномов",
-    "Worldbuilding/Regions/Филдская провинция/Towns/Форпост Высокие башни Филда",
-    "Worldbuilding/Regions/Филдская провинция/Towns/Форпост Валентис 1",
-    "Worldbuilding/Regions/Филдская провинция/Towns/Деревня Кривоземье",
-    "Worldbuilding/Regions/Филдская провинция/Towns/Город Главноград",
-    "Worldbuilding/History/Начало времён"
+    "World/Worldbuilding/Regions/Филдская провинция/Towns/Поселение лесных гномов",
+    "World/Worldbuilding/Regions/Филдская провинция/Towns/Форпост Высокие башни Филда"
   ]
 }
