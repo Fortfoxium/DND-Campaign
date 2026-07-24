@@ -37,12 +37,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Worldbuilding/History/Времена сытости/Времена сытости.md",
+                "file": "World/Worldbuilding/History/Времена упокоений.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Времена сытости"
+              "title": "Времена упокоений"
             }
           }
         ],
@@ -221,14 +221,17 @@
   },
   "active": "f34a71ef73d5b82f",
   "lastOpenFiles": [
+    "World/Worldbuilding/History/77-летняя северная война/77-летняя северная война.md",
+    "World/Worldbuilding/History/Век старых обид.md",
+    "World/Worldbuilding/History/77-летняя северная война",
+    "World/Worldbuilding/History/Без названия.md",
+    "World/Worldbuilding/History/Времена сытости/Времена сытости.md",
     "World/Worldbuilding/History/Драконическая война/Драконическая война.md",
     "World/Worldbuilding/History/Начало времён/Начало времён.md",
     "World/Worldbuilding/History/Эпоха гнёта Драконов/Эпоха гнёта Драконов.md",
-    "World/Worldbuilding/History/77-летняя северная война.md",
     "World/Worldbuilding/Races/Гномы/Лесные гномы.md",
     "World/Worldbuilding/Races/Эльфы/Эльфы.md",
     "World/Worldbuilding/Races/Эльфы/Дроу.md",
-    "World/Worldbuilding/History/Времена сытости/Времена сытости.md",
     "World/Worldbuilding/History/Времена упокоений.md",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Герцогство Лискон Маа.md",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Баронство Ашвинг.md",
@@ -244,9 +247,6 @@
     "World/Characters/NPC/Барон Фостер.md",
     "World/Characters/NPC/Мартин.md",
     "World/Characters/NPC/Вененум ан Лантан.md",
-    "World/Characters/NPC/Беллум ан Эруд луин.md",
-    "Metainformation/Meta/Templates/Faction.md",
-    "Metainformation/Meta/Templates/NPC.md",
     "Pasted image 20260713123108.png",
     "Pasted image 20260713120530.png",
     "Pasted image 20260713115809.png",
@@ -266,7 +266,6 @@
     "Meta/Advice",
     "Worldbuilding/History/Вековой упадок",
     "Worldbuilding/History/77 летняя война",
-    "World/Worldbuilding/Regions/Филдская провинция/Towns/Поселение лесных гномов",
-    "World/Worldbuilding/Regions/Филдская провинция/Towns/Форпост Высокие башни Филда"
+    "World/Worldbuilding/Regions/Филдская провинция/Towns/Поселение лесных гномов"
   ]
 }
