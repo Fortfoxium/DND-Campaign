@@ -37,12 +37,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Worldbuilding/Factions/Правительство герцогства Лискон Маа.md",
+                "file": "World/Worldbuilding/Magic/Как устроены сущности.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Правительство герцогства Лискон Маа"
+              "title": "Как устроены сущности"
             }
           }
         ],
@@ -222,6 +222,7 @@
   "active": "f34a71ef73d5b82f",
   "lastOpenFiles": [
     "World/Worldbuilding/Factions/Правительство герцогства Лискон Маа.md",
+    "World/Worldbuilding/Magic/Как устроены сущности.md",
     "World/Worldbuilding/Factions/Наёмники Сиитаунская белая гвардия.md",
     "World/Worldbuilding/Factions/Истинные сыны Ульдара.md",
     "World/Worldbuilding/Factions/Банда Кровавые топоры.md",
@@ -246,7 +247,6 @@
     "Metainformation/Plot/Arcs/Путь Грепа.md",
     "World/Characters/NPC/Барон Освальд фон Герд.md",
     "World/Characters/NPC/Герцог Сигизмунд Вельф.md",
-    "World/Characters/NPC/Громгол Серобородый.md",
     "Metainformation/Useful things",
     "World/Worldbuilding/Religions",
     "World/Worldbuilding/Regions/Филдская провинция/Towns/Поселение лесных гномов",
