@@ -37,12 +37,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Worldbuilding/Magic/Как устроены сущности.md",
+                "file": "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Баронство Ашвинг.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Как устроены сущности"
+              "title": "Баронство Ашвинг"
             }
           }
         ],
@@ -66,7 +66,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Файловый менеджер"
@@ -221,32 +223,33 @@
   },
   "active": "f34a71ef73d5b82f",
   "lastOpenFiles": [
-    "World/Worldbuilding/Factions/Правительство герцогства Лискон Маа.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Герцогство Лискон Маа.md",
+    "World/Worldbuilding/Religions/Поклонники тёмной твердыни.md",
+    "World/Worldbuilding/Religions/Сестринство шипа розы.md",
+    "World/Worldbuilding/Races/Эльфы/Эльфы лесные.md",
+    "World/Worldbuilding/Races/Эльфы/Эльфы высшие.md",
+    "World/Worldbuilding/Races/Голиафы/Без названия.md",
+    "World/Worldbuilding/Races/Гномы/Скальные гномы.md",
+    "World/Worldbuilding/Races/Гномы/Лесные гномы.md",
+    "World/Worldbuilding/Magic/Механика магии в мире.md",
     "World/Worldbuilding/Magic/Как устроены сущности.md",
+    "World/Worldbuilding/History/Времена упокоений.md",
+    "World/Worldbuilding/History/Вековой упадок.md",
+    "World/Worldbuilding/History/Век старых обид.md",
+    "World/Worldbuilding/History/Драконическая война/Драконическая война.md",
+    "World/Worldbuilding/History/Начало времён/Начало времён.md",
+    "World/Worldbuilding/History/Времена сытости/Времена сытости.md",
+    "World/Worldbuilding/History/77-летняя северная война/77-летняя северная война.md",
+    "World/Worldbuilding/Factions/Правительство герцогства Лискон Маа.md",
+    "World/Worldbuilding/Factions/Община Семь корней.md",
     "World/Worldbuilding/Factions/Наёмники Сиитаунская белая гвардия.md",
     "World/Worldbuilding/Factions/Истинные сыны Ульдара.md",
-    "World/Worldbuilding/Factions/Банда Кровавые топоры.md",
-    "World/Worldbuilding/Factions/Преступная организация Серые тени.md",
-    "World/Worldbuilding/Factions/Община Семь корней.md",
-    "World/Worldbuilding/Factions/Синесборская Церковь Артеи.md",
-    "World/Worldbuilding/Factions/Правительство Княжества Бордерского.md",
-    "World/Worldbuilding/Factions/Правительство Провинции Филдской.md",
-    "World/Worldbuilding/Factions/Правительство Герцогства Сиитаунского.md",
-    "World/Worldbuilding/Factions/Правительство Герцогства Луридон.md",
-    "World/Worldbuilding/History/Драконическая война/Драконическая война.md",
-    "World/Worldbuilding/History/Эпоха гнёта Драконов/Эпоха гнёта Драконов.md",
-    "World/Worldbuilding/History/Начало времён/Начало времён.md",
-    "World/Worldbuilding/Factions/Торговая гильдия Луридона.md",
-    "World/Worldbuilding/Factions/Ниума Шелкос.md",
-    "Metainformation/Meta/Templates/Faction.md",
-    "Metainformation/Meta/Templates/NPC.md",
-    "World/Worldbuilding/Regions/Герцогство Луридон/Towns/Баронство Вестхуч/Баронство Вестхуч.md",
-    "World/Characters/NPC/Греп.md",
-    "World/Characters/NPC/Гобо.md",
-    "World/Characters/NPC/Парицио Бертоль.md",
-    "Metainformation/Plot/Arcs/Путь Грепа.md",
+    "World/Characters/NPC/Громгол Серобородый.md",
+    "World/Characters/NPC/Берграмм.md",
+    "World/Characters/NPC/Беллум ан Эруд луин.md",
+    "World/Characters/NPC/Барон Фостер.md",
     "World/Characters/NPC/Барон Освальд фон Герд.md",
-    "World/Characters/NPC/Герцог Сигизмунд Вельф.md",
+    "Pasted image 20260727115419.png",
     "Metainformation/Useful things",
     "World/Worldbuilding/Religions",
     "World/Worldbuilding/Regions/Филдская провинция/Towns/Поселение лесных гномов",
@@ -266,7 +269,6 @@
     "Metainformation/Content/Pasted image 20260710114810.png",
     "Metainformation/Content/Pasted image 20260710114610.png",
     "Pasted image 20260713115809.png",
-    "Pasted image 20260713113909.png",
     "Без названия.canvas"
   ]
 }
