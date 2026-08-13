@@ -37,12 +37,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Metainformation/Plot/Arcs/Проклятие Фенриса.md",
+                "file": "World/Characters/Players/Шин.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Проклятие Фенриса"
+              "title": "Шин"
             }
           }
         ],
@@ -66,7 +66,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Файловый менеджер"
@@ -221,6 +223,14 @@
   },
   "active": "f34a71ef73d5b82f",
   "lastOpenFiles": [
+    "World/Characters/Players/Фенрис.md",
+    "World/Characters/Players/Ульфгар Рудагор.md",
+    "World/Characters/Players/Симон.md",
+    "World/Characters/Players/Миша 0.2.md",
+    "World/Characters/Players/Даниэ́ла До́рре Ли́ррен Лю́ме ан Лиско́н.md",
+    "World/Characters/Players/Шин.md",
+    "Metainformation/Meta/Templates/NPC.md",
+    "Metainformation/Plot/Arcs/Проклятие Фенриса.md",
     "Pasted image 20260813114115.png",
     "Metainformation/Meta/Advice.md",
     "Metainformation/Meta/Useful links.md",
@@ -240,13 +250,6 @@
     "World/Worldbuilding/History/Эпоха гнёта Драконов/Эпоха гнёта Драконов.md",
     "World/Worldbuilding/History/Начало времён/Начало времён.md",
     "World/Worldbuilding/Factions/Торговая гильдия Луридона.md",
-    "World/Worldbuilding/Factions/Ниума Шелкос.md",
-    "Metainformation/Meta/Templates/Faction.md",
-    "Metainformation/Meta/Templates/NPC.md",
-    "World/Worldbuilding/Regions/Герцогство Луридон/Towns/Баронство Вестхуч/Баронство Вестхуч.md",
-    "World/Characters/NPC/Греп.md",
-    "World/Characters/NPC/Гобо.md",
-    "World/Characters/NPC/Парицио Бертоль.md",
     "Metainformation/Useful things",
     "World/Worldbuilding/Religions",
     "World/Worldbuilding/Regions/Филдская провинция/Towns/Поселение лесных гномов",
@@ -266,7 +269,6 @@
     "Metainformation/Content/Pasted image 20260710114810.png",
     "Metainformation/Content/Pasted image 20260710114610.png",
     "Pasted image 20260713115809.png",
-    "Pasted image 20260713113909.png",
     "Без названия.canvas"
   ]
 }
