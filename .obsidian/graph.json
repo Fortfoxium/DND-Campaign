@@ -13,6 +13,13 @@
         "a": 1,
         "rgb": 16711680
       }
+    },
+    {
+      "query": "[\"тип\":character]",
+      "color": {
+        "a": 1,
+        "rgb": 65322
+      }
     }
   ],
   "collapse-display": true,
@@ -25,6 +32,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.7132754626224221,
+  "scale": 0.713275462622416,
   "close": true
 }
