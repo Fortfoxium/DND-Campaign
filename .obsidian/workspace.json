@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Characters/NPC/Эша Диаконисса.md",
+                "file": "World/Worldbuilding/Events/Грибной сбор.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Эша Диаконисса"
+              "title": "Грибной сбор"
             }
           },
           {
@@ -211,8 +211,18 @@
   },
   "active": "ebee838e03981898",
   "lastOpenFiles": [
-    "World/Characters/NPC/Элизабет Маарон.md",
+    "Metainformation/History/Драконическая война/Драконическая война.md",
+    "Metainformation/History/Эпоха гнёта Драконов/Эпоха гнёта Драконов.md",
+    "Metainformation/History/Начало времён/Начало времён.md",
+    "Metainformation/History/Вековой упадок.md",
+    "Metainformation/History/Времена упокоений.md",
+    "Metainformation/History/Времена сытости/Времена сытости.md",
+    "Metainformation/History/77-летняя северная война/77-летняя северная война.md",
+    "World/Worldbuilding/Events/День рождения короля.md",
+    "World/Worldbuilding/Events/Грибной сбор.md",
+    "Metainformation/History/Век старых обид.md",
     "World/Characters/NPC/Эша Диаконисса.md",
+    "World/Characters/NPC/Элизабет Маарон.md",
     "World/Worldbuilding/Religions/Сестринство шипа розы.md",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Баронство Ашвинг.md",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Фургон Гоба.md",
@@ -230,16 +240,6 @@
     "World/Worldbuilding/Regions/Герцогство Сиитаунское/Герцогство Сиитаунское.md",
     "World/Worldbuilding/Regions/Герцогство Сиитаунское/Towns/Сиитаун/Сиитаун.md",
     "World/Worldbuilding/Factions/Истинные сыны Ульдара.md",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Фортпост Ярость Ульдара Красного/Скрытая база мятежников.md",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Фортпост Ярость Ульдара Красного/Фортпост Ярость Ульдара Красного.md",
-    "World/Characters/Players/Каэль.md",
-    "World/Worldbuilding/Factions/Ниума Шелкос.md",
-    "World/Worldbuilding/Regions/Герцогство Ниума/Towns/Усть-страж/Торговая палата.md",
-    "World/Worldbuilding/Regions/Герцогство Ниума/Towns/Усть-страж/Усть-страж.md",
-    "World/Worldbuilding/Regions/Герцогство Луридон/Towns/Цитадель Вайсбур/Торговый дом.md",
-    "World/Worldbuilding/Factions/Торговая гильдия Луридона.md",
-    "World/Worldbuilding/Factions/Банда Кровавые топоры.md",
-    "World/Worldbuilding/Factions/Наёмники Сиитаунская белая гвардия.md",
     "World/Worldbuilding/Regions/Филдская провинция/Towns/Высокие башни филда",
     "World/Worldbuilding/Regions/Филдская провинция/Towns/Королевская стойкость",
     "World/Worldbuilding/Regions/Филдская провинция/Towns/Валентис 1",
