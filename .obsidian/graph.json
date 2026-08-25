@@ -1,5 +1,5 @@
 {
-  "collapse-filter": false,
+  "collapse-filter": true,
   "search": "path:World  ",
   "showTags": false,
   "showAttachments": false,
@@ -20,6 +20,13 @@
         "a": 1,
         "rgb": 65322
       }
+    },
+    {
+      "query": "[\"Тип\":npc]",
+      "color": {
+        "a": 1,
+        "rgb": 13500364
+      }
     }
   ],
   "collapse-display": true,
@@ -27,11 +34,11 @@
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
-  "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.7132754626224095,
+  "collapse-forces": false,
+  "centerStrength": 0,
+  "repelStrength": 2.19858881276204,
+  "linkStrength": 0.640044994375703,
+  "linkDistance": 56,
+  "scale": 0.5087618855791513,
   "close": true
 }
