@@ -13,12 +13,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Worldbuilding/Regions/Герцогство Лискон Маа/Герцогство Лискон Маа.md",
+                "file": "World/Worldbuilding/Religions/Секта 'Перерождения'.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Герцогство Лискон Маа"
+              "title": "Секта 'Перерождения'"
+            }
+          },
+          {
+            "id": "da675465858ad484",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World/Worldbuilding/Religions/Сестринство шипа розы.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Сестринство шипа розы"
             }
           },
           {
@@ -27,15 +41,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Worldbuilding/Regions/Герцогство Луридон/Герцогство Луридон.md",
+                "file": "World/Worldbuilding/Factions/Банда Кровавые топоры.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Герцогство Луридон"
+              "title": "Банда Кровавые топоры"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -209,21 +224,24 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "ebee838e03981898",
+  "active": "f34a71ef73d5b82f",
   "lastOpenFiles": [
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Заброшенная хата за стенами.md",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Баронство Ашвинг.md",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Фортпост Ярость Ульдара Красного/Скрытая база мятежников.md",
-    "World/Worldbuilding/Religions/Секта 'Перерождения'.md",
-    "Metainformation/History/Вековой упадок.md",
-    "World/Worldbuilding/Religions/Сестринство шипа розы.md",
-    "Metainformation/History/Времена упокоений.md",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Библиотека Ашвинга.md",
-    "World/Worldbuilding/Events/Байбский день.md",
     "World/Worldbuilding/Events/Грибной сбор.md",
+    "World/Worldbuilding/Events/Байбский день.md",
+    "World/Worldbuilding/Events/Красная декада.md",
     "World/Worldbuilding/Events/День рождения короля.md",
     "World/Worldbuilding/Events/Закрытие глаз.md",
-    "World/Worldbuilding/Events/Красная декада.md",
+    "World/Worldbuilding/Religions/Сестринство шипа розы.md",
+    "World/Worldbuilding/Religions/Секта 'Перерождения'.md",
+    "World/Worldbuilding/Regions/Герцогство Луридон/Герцогство Луридон.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Герцогство Лискон Маа.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Баронство Ашвинг.md",
+    "Metainformation/Meta/Templates/Region.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Заброшенная хата за стенами.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Фортпост Ярость Ульдара Красного/Скрытая база мятежников.md",
+    "Metainformation/History/Вековой упадок.md",
+    "Metainformation/History/Времена упокоений.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Библиотека Ашвинга.md",
     "Metainformation/Magic/Как устроены сущности.md",
     "Metainformation/History/Драконическая война/Драконическая война.md",
     "Metainformation/History/Эпоха гнёта Драконов/Эпоха гнёта Драконов.md",
@@ -234,9 +252,6 @@
     "World/Characters/NPC/Эша Диаконисса.md",
     "World/Characters/NPC/Элизабет Маарон.md",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Фургон Гоба.md",
-    "World/Characters/NPC/Гобо.md",
-    "World/Worldbuilding/Regions/Герцогство Луридон/Towns/Баронство Вестхуч/Баронство Вестхуч.md",
-    "World/Worldbuilding/Regions/Герцогство Луридон/Towns/Верфи Валентиса/Верфи Валентиса.md",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Geography/Остров великой Ели",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Geography",
     "World/Worldbuilding/Regions/Герцогство Луридон/Geography/Остров дракона",
