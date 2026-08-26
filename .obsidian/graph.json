@@ -1,5 +1,5 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "path:World  ",
   "showTags": false,
   "showAttachments": false,
@@ -39,6 +39,6 @@
   "repelStrength": 2.19858881276204,
   "linkStrength": 0.640044994375703,
   "linkDistance": 56,
-  "scale": 0.5087618855791513,
+  "scale": 0.2588386562181079,
   "close": true
 }
