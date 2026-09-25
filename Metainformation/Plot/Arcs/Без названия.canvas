@@ -1,0 +1,40 @@
+{
+	"nodes":[
+		{"id":"d6d32eb60904e083","type":"file","file":"World/Characters/NPC/Гобо.md","x":-1120,"y":-2320,"width":400,"height":400},
+		{"id":"489a41f27a77e7dc","type":"file","file":"World/Characters/NPC/Эша Диаконисса.md","x":85,"y":-2320,"width":400,"height":400},
+		{"id":"9741a33167fc5ee8","x":85,"y":-1800,"width":400,"height":400,"type":"file","file":"World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Храм освященной воды.md"},
+		{"id":"242c36dcfdcc084a","x":-1120,"y":-1800,"width":400,"height":400,"type":"file","file":"World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Фургон Гоба.md"},
+		{"id":"b358237bfb34eadd","type":"file","file":"World/Characters/NPC/Барон Освальд фон Герд.md","x":1600,"y":-560,"width":400,"height":400},
+		{"id":"674f888837c039f0","type":"file","file":"World/Characters/NPC/Каспар Майер.md","x":1120,"y":-560,"width":400,"height":400},
+		{"id":"fb8d2b04dd29fe8f","type":"file","file":"World/Characters/NPC/Тортуз Манский.md","x":640,"y":-560,"width":400,"height":400},
+		{"id":"37f7627cfd0a914f","type":"file","file":"World/Characters/NPC/Мартин.md","x":160,"y":-560,"width":400,"height":400},
+		{"id":"c6e55ab22754606f","x":1600,"y":-40,"width":400,"height":400,"type":"file","file":"World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Замок Герд.md"},
+		{"id":"e42392894f694fdb","x":640,"y":-40,"width":400,"height":400,"type":"file","file":"World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Темница.md"},
+		{"id":"10f3056c42b36d31","type":"file","file":"World/Characters/NPC/Берграмм.md","x":-1520,"y":-960,"width":400,"height":400},
+		{"id":"d9bfa47b47551119","x":160,"y":-40,"width":400,"height":400,"type":"file","file":"World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Таверна 'Пчелиный улей'.md"},
+		{"id":"93a7fc1b477c3c19","type":"file","file":"World/Characters/NPC/Греп.md","x":-2120,"y":480,"width":400,"height":400},
+		{"id":"defc296037c3bdaa","type":"file","file":"World/Characters/NPC/Парицио Бертоль.md","x":-1520,"y":480,"width":400,"height":400},
+		{"id":"20612c9d998e4997","type":"file","file":"World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Библиотека Ашвинга.md","x":-1120,"y":1120,"width":400,"height":400},
+		{"id":"a9a1d208df4a2ef6","type":"file","file":"World/Characters/NPC/Элизабет Маарон.md","x":-2000,"y":-960,"width":400,"height":400},
+		{"id":"80a047df7825ec00","x":-2000,"y":-440,"width":400,"height":400,"type":"file","file":"World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Общежитие.md"},
+		{"id":"0cd471573a5a8ccb","type":"file","file":"World/Characters/NPC/Сим.md","x":-200,"y":1120,"width":400,"height":400},
+		{"id":"973288b5949641ba","type":"file","file":"World/Characters/NPC/Мудрый Ась.md","x":285,"y":1120,"width":400,"height":400}
+	],
+	"edges":[
+		{"id":"d2a2c4c0487bf7f7","fromNode":"93a7fc1b477c3c19","fromSide":"right","toNode":"defc296037c3bdaa","toSide":"left"},
+		{"id":"51fbadac3829202d","fromNode":"0cd471573a5a8ccb","fromSide":"right","toNode":"973288b5949641ba","toSide":"left"},
+		{"id":"3ca528d404adc72b","fromNode":"fb8d2b04dd29fe8f","fromSide":"right","toNode":"674f888837c039f0","toSide":"left"},
+		{"id":"83fbb64811bc1f27","fromNode":"defc296037c3bdaa","fromSide":"bottom","toNode":"20612c9d998e4997","toSide":"left"},
+		{"id":"ccc4ced2d90e2bfd","fromNode":"93a7fc1b477c3c19","fromSide":"bottom","toNode":"20612c9d998e4997","toSide":"left"},
+		{"id":"dfaecf218de81b24","fromNode":"10f3056c42b36d31","fromSide":"bottom","toNode":"d9bfa47b47551119","toSide":"top"},
+		{"id":"eff5c54635eb3a47","fromNode":"d6d32eb60904e083","fromSide":"bottom","toNode":"242c36dcfdcc084a","toSide":"top"},
+		{"id":"f9dd6739044da191","fromNode":"489a41f27a77e7dc","fromSide":"bottom","toNode":"9741a33167fc5ee8","toSide":"top"},
+		{"id":"8a8e3aa889944d40","fromNode":"674f888837c039f0","fromSide":"right","toNode":"b358237bfb34eadd","toSide":"left"},
+		{"id":"8263a407e28e6860","fromNode":"37f7627cfd0a914f","fromSide":"right","toNode":"fb8d2b04dd29fe8f","toSide":"left"},
+		{"id":"ad4d69853b1452b8","fromNode":"b358237bfb34eadd","fromSide":"bottom","toNode":"c6e55ab22754606f","toSide":"top"},
+		{"id":"e88ca2860e97fafe","fromNode":"674f888837c039f0","fromSide":"bottom","toNode":"c6e55ab22754606f","toSide":"top"},
+		{"id":"c5f934ad9379e862","fromNode":"fb8d2b04dd29fe8f","fromSide":"bottom","toNode":"e42392894f694fdb","toSide":"top"},
+		{"id":"2fe373202d601760","fromNode":"37f7627cfd0a914f","fromSide":"bottom","toNode":"d9bfa47b47551119","toSide":"top"},
+		{"id":"9707c7ebe1fd6b98","fromNode":"a9a1d208df4a2ef6","fromSide":"bottom","toNode":"80a047df7825ec00","toSide":"top"}
+	]
+}
