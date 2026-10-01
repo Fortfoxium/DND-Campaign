@@ -4,66 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "8ce03682554e3aaf",
+        "id": "6e09d95a423608be",
         "type": "tabs",
         "children": [
           {
-            "id": "ff196574db2289ba",
-            "type": "leaf",
-            "state": {
-              "type": "cm-changelog-view",
-              "state": {},
-              "icon": "rocket",
-              "title": "Changelog of Canvas Mindmap"
-            }
-          },
-          {
-            "id": "0cabaf676298964a",
+            "id": "a2e30711047760db",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World/Worldbuilding/Factions/Истинные сыны Ульдара.md",
+                "file": "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Замок Герд.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Истинные сыны Ульдара"
-            }
-          },
-          {
-            "id": "3c95ed09d3cf605b",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Metainformation/Plot/Arcs/Без названия.canvas",
-                "viewState": {
-                  "x": 485,
-                  "y": 1320,
-                  "zoom": 0
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Без названия"
-            }
-          },
-          {
-            "id": "50a1c8f31c36f091",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Metainformation/Plot/Quests/Медвежья услуга.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Медвежья услуга"
+              "title": "Замок Герд"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -97,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Эйри",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -237,56 +195,55 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "50a1c8f31c36f091",
+  "active": "a2e30711047760db",
   "lastOpenFiles": [
-    "Metainformation/Plot/Quests",
-    "World/Characters/NPC/Мудрый Ась.md",
-    "Metainformation/Plot/Quests/Медвежья услуга.md",
-    "Metainformation/Plot/Arcs/Без названия.canvas",
-    "World/Characters/NPC/Парицио Бертоль.md",
-    "Metainformation/Meta/Templates/Town.md",
-    "Metainformation/Meta/Templates/Player.md",
-    "Metainformation/Meta/Templates/Не подтвержден 235294.crdownload",
-    "Metainformation/Meta/Templates/Faction.md",
-    "Metainformation/Meta/Templates/Не подтвержден 574881.crdownload",
-    "Metainformation/Meta/Templates/NPC.md",
-    "Metainformation/Meta/Templates/Не подтвержден 789092.crdownload",
-    "Metainformation/Meta/Templates/Region.md",
-    "Metainformation/Meta/Templates/Location.md",
-    "Metainformation/Meta/Advice.md",
-    "Без названия 4.base",
-    "World/Worldbuilding/Factions/Истинные сыны Ульдара.md",
-    "World/Characters/NPC/Греп.md",
-    "World/Characters/NPC/Гобо.md",
-    "World/Characters/NPC/Маркус Антолио.md",
-    "World/Characters/NPC/Мария Фортес.md",
-    "World/Characters/NPC/Левити Травоног.md",
-    "World/Characters/NPC/Эша Диаконисса.md",
-    "World/Characters/NPC/Берграмм.md",
-    "World/Characters/NPC/Герцог Сигизмунд Вельф.md",
-    "World/Characters/NPC/Громгол Серобородый.md",
-    "World/Characters/NPC/Кармен ан Аймерсила.md",
-    "World/Characters/NPC/Каспар Майер.md",
-    "World/Characters/NPC/Элизабет Маарон.md",
-    "World/Characters/NPC/Тортуз Манский.md",
-    "World/Characters/NPC/Тимми Фортес.md",
-    "Metainformation/Plot/Arcs/Сюжет.canvas",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Баронство Ашвинг.md",
+    "Metainformation/Content/Pasted image 20260713120530.png",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Замок Герд.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Общежитие.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Темница.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Фургон Гоба.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Храм освященной воды.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Библиотека Ашвинга.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Заброшенная хата за стенами.md",
+    "Metainformation/Content/Pasted image 20260727115419.png",
+    "Metainformation/Content/Pasted image 20260713123108.png",
+    "Metainformation/Content/Pasted image 20260813114115.png",
+    "Metainformation/Content/Pasted image 20261001233923.png",
+    "Metainformation/Content/CoaMaker.png",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Герцогство Лискон Маа.md",
+    "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Миллет/Деревня Миллет.md",
+    "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Беритоп/Деревня Беритоп.md",
+    "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Миллтоп/Деревня Миллтоп.md",
+    "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Беритоп",
+    "World/Worldbuilding/Regions/Филдская провинция/Towns/Филдфорт/Филдфорт.md",
+    "World/Worldbuilding/Regions/Филдская провинция/Филдская провинция.md",
+    "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Миллтоп",
+    "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Миллет",
+    "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Лоу Кроссрод/Деревня Лоу Кроссрод.md",
+    "World/Worldbuilding/Regions/Филдская провинция/Towns/Филдфорт",
+    "World/Worldbuilding/Regions/Герцогство Сиитаунское/Towns/Вудфорт/Вудфорт.md",
+    "World/Worldbuilding/Regions/Герцогство Сиитаунское/Towns/Лоу-байб/Лоу-байб.md",
+    "World/Worldbuilding/Regions/Герцогство Сиитаунское/Towns/Вудфорт",
+    "World/Worldbuilding/Regions/Герцогство Ниума/Towns/Тионис Димеон/Тионис Димеон.md",
+    "World/Worldbuilding/Regions/Герцогство Ниума/Towns/Деревня Скальдэ/Деревня Скальдэ.md",
+    "World/Worldbuilding/Regions/Герцогство Ниума/Towns/Тионис Димеон",
+    "World/Worldbuilding/Regions/Герцогство Ниума/Towns/Баронство Резерфонд/Баронство Резерфонд.md",
+    "World/Worldbuilding/Regions/Герцогство Луридон/Герцогство Луридон.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Деревня Нортхейвен/Деревня Нортхейвен.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Деревня Маунтгейт/Деревня Маунтгейт.md",
+    "World/Worldbuilding/Regions/Герцогство Луридон/Towns/Ферма Олдмиллер/Ферма Олдмиллер.md",
+    "World/Worldbuilding/Factions/Государство Луридонское объединение великих земель.md",
     "Без названия 3.base",
+    "Без названия 4.base",
     "Без названия 2.base",
     "Без названия 1.base",
-    "Без названия.base",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Geography/Остров великой Ели",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Geography",
+    "Metainformation/Plot/Arcs/Квест 'Медвежья услуга'.canvas",
+    "Metainformation/Content/CoaMaker (1).png",
+    "Metainformation/Content/CoaMaker (2).png",
+    "Metainformation/Plot/Arcs/Сюжет.canvas",
     "Metainformation/Content/Без имени.png",
-    "Metainformation/Content/Pasted image 20260813114115.png",
-    "Metainformation/Content/Pasted image 20260713123108.png",
-    "Metainformation/Content/Pasted image 20260713120530.png",
     "Metainformation/Content/Pasted image 20260710154718.png",
-    "Metainformation/Content/Pasted image 20260710154621.png",
-    "Metainformation/Content/Pasted image 20260710153035.png",
-    "Metainformation/Content/Pasted image 20260710114810.png",
-    "Metainformation/Content/Pasted image 20260710114610.png",
-    "Pasted image 20260713115809.png",
     "Без названия.canvas"
   ]
 }

@@ -3,7 +3,7 @@
   "search": "path:World  ",
   "showTags": false,
   "showAttachments": false,
-  "hideUnresolved": false,
+  "hideUnresolved": true,
   "showOrphans": true,
   "collapse-color-groups": false,
   "colorGroups": [
@@ -35,10 +35,10 @@
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
   "collapse-forces": false,
-  "centerStrength": 0,
-  "repelStrength": 2.19858881276204,
-  "linkStrength": 0.640044994375703,
-  "linkDistance": 56,
-  "scale": 0.508761885579149,
+  "centerStrength": 0.0197073170731707,
+  "repelStrength": 9.01073170731707,
+  "linkStrength": 0.856390243902439,
+  "linkDistance": 30,
+  "scale": 0.18462326225853873,
   "close": true
 }
