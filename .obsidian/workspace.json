@@ -11,14 +11,17 @@
             "id": "a2e30711047760db",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "World/Worldbuilding/Factions/Банда Кровавые топоры.md",
-                "mode": "source",
-                "source": false
+                "file": "Metainformation/Plot/Arcs/Квест 'Медвежья услуга'.canvas",
+                "viewState": {
+                  "x": 2711.87307511042,
+                  "y": 1942.7812599263452,
+                  "zoom": -1.3124878324023246
+                }
               },
-              "icon": "lucide-file",
-              "title": "Банда Кровавые топоры"
+              "icon": "lucide-layout-dashboard",
+              "title": "Квест 'Медвежья услуга'"
             }
           }
         ]
@@ -197,8 +200,20 @@
   },
   "active": "a2e30711047760db",
   "lastOpenFiles": [
-    "World/Worldbuilding/Factions/Государство Луридонское объединение великих земель.md",
+    "Metainformation/Meta/Templates/Region.md",
+    "Metainformation/Meta/Templates/Town.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Шахты Фазгорского хребта/Шахты Фазгорского хребта.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Фургон Гоба.md",
+    "World/Worldbuilding/Events/Красная декада.md",
+    "World/Worldbuilding/Events/Байбский день.md",
+    "Metainformation/Races/Эльфы/Дроу.md",
+    "World/Worldbuilding/Events/Грибной сбор.md",
+    "World/Worldbuilding/Events/День рождения короля.md",
+    "World/Worldbuilding/Religions/Сестринство шипа розы.md",
+    "World/Worldbuilding/Religions/Секта 'Перерождения'.md",
+    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Замок Герд.md",
     "World/Worldbuilding/Factions/Банда Кровавые топоры.md",
+    "World/Worldbuilding/Factions/Государство Луридонское объединение великих земель.md",
     "Зелёный герб с геометрическим черепом.png",
     "World/Worldbuilding/Factions/Истинные сыны Ульдара.md",
     "World/Worldbuilding/Factions/Кареллонский консортиум.md",
@@ -216,25 +231,13 @@
     "Metainformation/Useful things/Traders",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Баронство Ашвинг.md",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Библиотека Ашвинга.md",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Замок Герд.md",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Общежитие.md",
     "World/Characters/NPC/Ганс фон Де Лэнд.md",
     "World/Characters/NPC/Герцог Сигизмунд Вельф.md",
     "World/Characters/NPC/Беллум ан Эруд луин.md",
     "World/Characters/NPC/Барон Фостер.md",
     "World/Characters/NPC/Берграмм.md",
-    "World/Characters/NPC/Барон Освальд фон Герд.md",
-    "World/Characters/NPC/Артур фон унд цу Вельф.md",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Фургон Гоба.md",
-    "World/Characters/NPC/Гобо.md",
     "Metainformation/Plot/Arcs/Квест 'Медвежья услуга'.canvas",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Темница.md",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Храм освященной воды.md",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Заброшенная хата за стенами.md",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Герцогство Лискон Маа.md",
-    "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Миллет/Деревня Миллет.md",
-    "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Беритоп/Деревня Беритоп.md",
-    "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Миллтоп/Деревня Миллтоп.md",
     "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Беритоп",
     "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Миллтоп",
     "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Миллет",
