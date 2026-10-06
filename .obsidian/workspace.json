@@ -11,17 +11,14 @@
             "id": "a2e30711047760db",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "Metainformation/Plot/Arcs/Квест 'Медвежья услуга'.canvas",
-                "viewState": {
-                  "x": 2711.87307511042,
-                  "y": 1942.7812599263452,
-                  "zoom": -1.3124878324023246
-                }
+                "file": "World/Characters/Players/Фенрис.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Квест 'Медвежья услуга'"
+              "icon": "lucide-file",
+              "title": "Фенрис"
             }
           }
         ]
@@ -83,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 609.5
+    "width": 271.5
   },
   "right": {
     "id": "e71988c564c09860",
@@ -200,6 +197,18 @@
   },
   "active": "a2e30711047760db",
   "lastOpenFiles": [
+    "Pasted image 20261006154437.png",
+    "World/Worldbuilding/Factions/Ниума Шелкос.md",
+    "Metainformation/Plot/Arcs/Квест 'Медвежья услуга'.canvas",
+    "Metainformation/Plot/Arcs/Проклятие Фенриса.md",
+    "Metainformation/Plot/Arcs/Путь Шина.md",
+    "Metainformation/Plot/Arcs/Путь Даниэлы.md",
+    "Metainformation/Plot/Arcs/Греп.md",
+    "Metainformation/Plot/Arcs/Путь Хунвальда.md",
+    "Metainformation/Plot/Arcs/Путь Каэля.md",
+    "Metainformation/Plot/Arcs/Путь Фенриса.md",
+    "Metainformation/Plot/Arcs/Сюжет.canvas",
+    "World/Characters/Players/Хунвальд Стализвон.md",
     "Metainformation/Meta/Templates/Region.md",
     "Metainformation/Meta/Templates/Town.md",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Шахты Фазгорского хребта/Шахты Фазгорского хребта.md",
@@ -226,18 +235,7 @@
     "Metainformation/Content/Pasted image 20260727115419.png",
     "Metainformation/Content/Pasted image 20261001233923.png",
     "Metainformation/Content/Pasted image 20260813114115.png",
-    "Metainformation/Useful things/Traders/Гоба.md",
-    "Metainformation/Useful things/Traders/Traders.md",
     "Metainformation/Useful things/Traders",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Баронство Ашвинг.md",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Библиотека Ашвинга.md",
-    "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Общежитие.md",
-    "World/Characters/NPC/Ганс фон Де Лэнд.md",
-    "World/Characters/NPC/Герцог Сигизмунд Вельф.md",
-    "World/Characters/NPC/Беллум ан Эруд луин.md",
-    "World/Characters/NPC/Барон Фостер.md",
-    "World/Characters/NPC/Берграмм.md",
-    "Metainformation/Plot/Arcs/Квест 'Медвежья услуга'.canvas",
     "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Беритоп",
     "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Миллтоп",
     "World/Worldbuilding/Regions/Филдская провинция/Towns/Деревня Миллет",
@@ -247,7 +245,6 @@
     "Без названия 3.base",
     "Без названия 4.base",
     "Без названия 2.base",
-    "Metainformation/Plot/Arcs/Сюжет.canvas",
     "Без названия.canvas"
   ]
 }
