@@ -37,7 +37,10 @@
 		{"id":"9bab2a4e6a49b137","type":"text","text":"Он собирает ядовитые грибы, для этого он вышел на Ася","x":-360,"y":4203,"width":250,"height":137},
 		{"id":"da1ca1aa6fb781ad","type":"text","text":"Констансий относит все эти вещи на какую-то базу повстанцев в горах","x":-841,"y":4480,"width":343,"height":96},
 		{"id":"c053f39d3e8f00f5","type":"text","text":"Шин и Ульфгар отделились и пошли в лес","x":1670,"y":1440,"width":250,"height":60},
-		{"id":"76c2949a2c287d69","type":"text","text":"Даниэла, Маркус и Фернрис остались в городе","x":1670,"y":1540,"width":250,"height":73}
+		{"id":"76c2949a2c287d69","type":"text","text":"Даниэла, Маркус и Фернрис остались в городе","x":1670,"y":1540,"width":250,"height":73},
+		{"id":"45f106cb47510145","x":4330,"y":675,"width":250,"height":60,"type":"text","text":"Новые персонажи, Каэль и Хунвальд"},
+		{"id":"002e2fb5b93d2eb5","x":4014,"y":764,"width":250,"height":60,"type":"text","text":"Они идут к Ашвингу чтобы выследить перснажа  "},
+		{"id":"215c088579582e03","x":3743,"y":1014,"width":250,"height":60,"type":"text","text":"Они "}
 	],
 	"edges":[
 		{"id":"d2a2c4c0487bf7f7","fromNode":"93a7fc1b477c3c19","fromSide":"right","toNode":"defc296037c3bdaa","toSide":"left","label":"Дружит"},
@@ -88,6 +91,8 @@
 		{"id":"c24350ea682d64c2","fromNode":"836c6385c4a61198","fromSide":"right","toNode":"da1ca1aa6fb781ad","toSide":"top"},
 		{"id":"ee1ddefdb23fc4e4","fromNode":"9bab2a4e6a49b137","fromSide":"bottom","toNode":"da1ca1aa6fb781ad","toSide":"top"},
 		{"id":"8b78a612bb1e4156","fromNode":"03e4eff43c2be480","fromSide":"right","toNode":"c053f39d3e8f00f5","toSide":"left"},
-		{"id":"cee0e09068d0430f","fromNode":"03e4eff43c2be480","fromSide":"right","toNode":"76c2949a2c287d69","toSide":"left"}
+		{"id":"cee0e09068d0430f","fromNode":"03e4eff43c2be480","fromSide":"right","toNode":"76c2949a2c287d69","toSide":"left"},
+		{"id":"0b717a26d67011b8","fromNode":"45f106cb47510145","fromSide":"bottom","toNode":"002e2fb5b93d2eb5","toSide":"top"},
+		{"id":"7d285b8480dbd9fb","fromNode":"002e2fb5b93d2eb5","fromSide":"left","toNode":"215c088579582e03","toSide":"right"}
 	]
 }
