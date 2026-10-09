@@ -38,9 +38,14 @@
 		{"id":"da1ca1aa6fb781ad","type":"text","text":"Констансий относит все эти вещи на какую-то базу повстанцев в горах","x":-841,"y":4480,"width":343,"height":96},
 		{"id":"c053f39d3e8f00f5","type":"text","text":"Шин и Ульфгар отделились и пошли в лес","x":1670,"y":1440,"width":250,"height":60},
 		{"id":"76c2949a2c287d69","type":"text","text":"Даниэла, Маркус и Фернрис остались в городе","x":1670,"y":1540,"width":250,"height":73},
-		{"id":"45f106cb47510145","x":4330,"y":675,"width":250,"height":60,"type":"text","text":"Новые персонажи, Каэль и Хунвальд"},
-		{"id":"002e2fb5b93d2eb5","x":4014,"y":764,"width":250,"height":60,"type":"text","text":"Они идут к Ашвингу чтобы выследить перснажа  "},
-		{"id":"215c088579582e03","x":3743,"y":1014,"width":250,"height":60,"type":"text","text":"Они "}
+		{"id":"45f106cb47510145","type":"text","text":"Новые персонажи, Каэль и Хунвальд","x":4330,"y":675,"width":250,"height":60},
+		{"id":"002e2fb5b93d2eb5","type":"text","text":"Они идут к Ашвингу чтобы выследить перснажа  ","x":4014,"y":764,"width":250,"height":60},
+		{"id":"215c088579582e03","type":"text","text":"при","x":3889,"y":1080,"width":250,"height":60},
+		{"id":"d058be32e605e4bb","x":2731,"y":1543,"width":269,"height":77,"type":"text","text":"Стража расскажет про то что видела Шина и Ульфгара"},
+		{"id":"27383c29c1b5f152","x":2499,"y":1355,"width":250,"height":60,"type":"text","text":"Страж"},
+		{"id":"87658dbc2848b6d8","x":2782,"y":1440,"width":250,"height":60,"type":"text","text":"Встретились в доме Сима"},
+		{"id":"ccc2402aff160d9a","x":3080,"y":1780,"width":320,"height":100,"type":"text","text":"Маркус скажет что эти двое могли попасть в беду. Или захотели оставить остальных без денег."},
+		{"id":"bf609980ca063b8d","x":2907,"y":1658,"width":250,"height":60,"type":"text","text":""}
 	],
 	"edges":[
 		{"id":"d2a2c4c0487bf7f7","fromNode":"93a7fc1b477c3c19","fromSide":"right","toNode":"defc296037c3bdaa","toSide":"left","label":"Дружит"},
@@ -93,6 +98,11 @@
 		{"id":"8b78a612bb1e4156","fromNode":"03e4eff43c2be480","fromSide":"right","toNode":"c053f39d3e8f00f5","toSide":"left"},
 		{"id":"cee0e09068d0430f","fromNode":"03e4eff43c2be480","fromSide":"right","toNode":"76c2949a2c287d69","toSide":"left"},
 		{"id":"0b717a26d67011b8","fromNode":"45f106cb47510145","fromSide":"bottom","toNode":"002e2fb5b93d2eb5","toSide":"top"},
-		{"id":"7d285b8480dbd9fb","fromNode":"002e2fb5b93d2eb5","fromSide":"left","toNode":"215c088579582e03","toSide":"right"}
+		{"id":"7d285b8480dbd9fb","fromNode":"002e2fb5b93d2eb5","fromSide":"left","toNode":"215c088579582e03","toSide":"right"},
+		{"id":"22a825bb99836684","fromNode":"76c2949a2c287d69","fromSide":"right","toNode":"d058be32e605e4bb","toSide":"left"},
+		{"id":"9895b48d614a231a","fromNode":"fb8d2b04dd29fe8f","fromSide":"right","toNode":"87658dbc2848b6d8","toSide":"top"},
+		{"id":"568b364c37bcef67","fromNode":"c053f39d3e8f00f5","fromSide":"right","toNode":"87658dbc2848b6d8","toSide":"left"},
+		{"id":"8fb6efb522890682","fromNode":"87658dbc2848b6d8","fromSide":"bottom","toNode":"d058be32e605e4bb","toSide":"top"},
+		{"id":"acc65a739b6ab096","fromNode":"ccc2402aff160d9a","fromSide":"top","toNode":"bf609980ca063b8d","toSide":"bottom"}
 	]
 }

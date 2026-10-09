@@ -11,14 +11,17 @@
             "id": "4e044ac561266f74",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Metainformation/Plot/Arcs/Путь Ульфгара.md",
-                "mode": "source",
-                "source": false
+                "file": "Metainformation/Plot/Arcs/Квест 'Медвежья услуга'.canvas",
+                "viewState": {
+                  "x": 3220.6648842596396,
+                  "y": 1516.8179835799674,
+                  "zoom": -1.0650339808095233
+                }
               },
-              "icon": "lucide-file",
-              "title": "Путь Ульфгара"
+              "icon": "lucide-layout-dashboard",
+              "title": "Квест 'Медвежья услуга'"
             }
           }
         ]
@@ -190,35 +193,38 @@
   },
   "active": "4e044ac561266f74",
   "lastOpenFiles": [
-    "Metainformation/Plot/Arcs/Путь Даниэлы.md",
+    "World/Characters/Players/Каэль.md",
+    "World/Characters/Players/Даниэ́ла До́рре Ли́ррен Лю́ме ан Лиско́н.md",
+    "file_000000000d38720ab398930bb4606eda.png",
+    "World/Characters/NPC/Маркус Антолио.md",
+    "file_00000000159081f5b9f1c222e816abde.png",
+    "Metainformation/Plot/Arcs/Квест 'Медвежья услуга'.canvas",
+    "World/Characters/Players/Фенрис.md",
+    "World/Characters/Players/Шин.md",
+    "World/Characters/Players/Хунвальд Стализвон.md",
+    "Pasted image 20261009125730.png",
+    "Metainformation/Plot/Arcs/Путь Хунвальда.md",
     "Metainformation/Plot/Arcs/Путь Ульфгара.md",
+    "Metainformation/History/Времена сытости/Времена сытости.md",
+    "Metainformation/Content/Штуки для НПС.md",
+    "Metainformation/Plot/Arcs/Путь Даниэлы.md",
     "Metainformation/Plot/Arcs/Путь Каэля.md",
     "Metainformation/Plot/Arcs/Путь Фенриса.md",
-    "Metainformation/Plot/Arcs/Путь Хунвальда.md",
     "Metainformation/Plot/Arcs/Путь Шина.md",
     "Metainformation/Plot/Arcs/Проклятие Фенриса.md",
     "Pasted image 20261009111829.png",
-    "Metainformation/Plot/Arcs/Квест 'Медвежья услуга'.canvas",
-    "World/Characters/Players/Каэль.md",
-    "World/Characters/Players/Даниэ́ла До́рре Ли́ррен Лю́ме ан Лиско́н.md",
     "World/Characters/Players/Ульфгар Рудагор.md",
-    "World/Characters/Players/Фенрис.md",
-    "World/Characters/Players/Хунвальд Стализвон.md",
-    "World/Characters/Players/Шин.md",
     "Pasted image 20261009090901.png",
     "Metainformation/Races/Дварфы/О Дварфах.md",
     "World/Worldbuilding/Religions/Секта драконопоклонников.md",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Ашвингский Почтамт.md",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Баронство Ашвинг.md",
     "World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Храм освященной воды.md",
-    "World/Characters/NPC/Маркус Антолио.md",
     "Metainformation/Content/Pasted image 20261007133025.png",
     "Metainformation/Content/Pasted image 20261006154437.png",
     "Metainformation/Content/Pasted image 20260727115419.png",
     "Metainformation/Content/Pasted image 20260713120530.png",
     "Metainformation/Content/CoaMaker (4).png",
-    "Metainformation/Content/CoaMaker (3).png",
-    "Metainformation/Content/Зелёный герб с геометрическим черепом.png",
     "World/Characters/NPC/Мудрый Ась.md",
     "World/Characters/NPC/Виктор Кремер.md"
   ]
