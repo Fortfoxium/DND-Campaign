@@ -41,11 +41,11 @@
 		{"id":"45f106cb47510145","type":"text","text":"Новые персонажи, Каэль и Хунвальд","x":4330,"y":675,"width":250,"height":60},
 		{"id":"002e2fb5b93d2eb5","type":"text","text":"Они идут к Ашвингу чтобы выследить перснажа  ","x":4014,"y":764,"width":250,"height":60},
 		{"id":"215c088579582e03","type":"text","text":"при","x":3889,"y":1080,"width":250,"height":60},
-		{"id":"d058be32e605e4bb","x":2731,"y":1543,"width":269,"height":77,"type":"text","text":"Стража расскажет про то что видела Шина и Ульфгара"},
-		{"id":"27383c29c1b5f152","x":2499,"y":1355,"width":250,"height":60,"type":"text","text":"Страж"},
-		{"id":"87658dbc2848b6d8","x":2782,"y":1440,"width":250,"height":60,"type":"text","text":"Встретились в доме Сима"},
-		{"id":"ccc2402aff160d9a","x":3080,"y":1780,"width":320,"height":100,"type":"text","text":"Маркус скажет что эти двое могли попасть в беду. Или захотели оставить остальных без денег."},
-		{"id":"bf609980ca063b8d","x":2907,"y":1658,"width":250,"height":60,"type":"text","text":""}
+		{"id":"d058be32e605e4bb","type":"text","text":"Стража расскажет про то что видела Шина и Ульфгара","x":2731,"y":1543,"width":269,"height":77},
+		{"id":"27383c29c1b5f152","type":"text","text":"Страж","x":2499,"y":1355,"width":250,"height":60},
+		{"id":"87658dbc2848b6d8","type":"text","text":"Встретились в доме Сима","x":2782,"y":1440,"width":250,"height":60},
+		{"id":"ccc2402aff160d9a","type":"text","text":"Маркус скажет что эти двое могли попасть в беду. Или захотели оставить остальных без денег.","x":3080,"y":1780,"width":320,"height":100},
+		{"id":"bf609980ca063b8d","type":"text","text":"","x":2907,"y":1658,"width":250,"height":60}
 	],
 	"edges":[
 		{"id":"d2a2c4c0487bf7f7","fromNode":"93a7fc1b477c3c19","fromSide":"right","toNode":"defc296037c3bdaa","toSide":"left","label":"Дружит"},
@@ -72,7 +72,6 @@
 		{"id":"6ddf6294fb234099","fromNode":"0cd471573a5a8ccb","fromSide":"left","toNode":"03e4eff43c2be480","toSide":"bottom","label":"Оставил записку некоему господину К. о том как попасть к Мудрому Асю"},
 		{"id":"cfd7161a2ea9371e","fromNode":"674f888837c039f0","fromSide":"bottom","toNode":"03e4eff43c2be480","toSide":"right","label":"Попросил помочь с медведем чтобы спасти душу барона"},
 		{"id":"c723a74ee760d699","fromNode":"03e4eff43c2be480","fromSide":"bottom","toNode":"973288b5949641ba","toSide":"top","label":"Идут к нему, но пока не знают кто он и что он"},
-		{"id":"625c912fa18b648e","fromNode":"2c35ae06e7e832e5","fromSide":"bottom","toNode":"0ef0934e318e092a","toSide":"top"},
 		{"id":"394d97bd2a535027","fromNode":"973288b5949641ba","fromSide":"right","toNode":"0ef0934e318e092a","toSide":"left"},
 		{"id":"dbbcedcf72bf8cfa","fromNode":"0ef0934e318e092a","fromSide":"right","toNode":"e270fd4fd4a6d364","toSide":"left"},
 		{"id":"4973306c9f488050","fromNode":"4d0e9ad0ea62bcd0","fromSide":"right","toNode":"f2164f97e5842b25","toSide":"left"},
@@ -103,6 +102,7 @@
 		{"id":"9895b48d614a231a","fromNode":"fb8d2b04dd29fe8f","fromSide":"right","toNode":"87658dbc2848b6d8","toSide":"top"},
 		{"id":"568b364c37bcef67","fromNode":"c053f39d3e8f00f5","fromSide":"right","toNode":"87658dbc2848b6d8","toSide":"left"},
 		{"id":"8fb6efb522890682","fromNode":"87658dbc2848b6d8","fromSide":"bottom","toNode":"d058be32e605e4bb","toSide":"top"},
-		{"id":"acc65a739b6ab096","fromNode":"ccc2402aff160d9a","fromSide":"top","toNode":"bf609980ca063b8d","toSide":"bottom"}
+		{"id":"acc65a739b6ab096","fromNode":"ccc2402aff160d9a","fromSide":"top","toNode":"bf609980ca063b8d","toSide":"bottom"},
+		{"id":"8a4a0f5ae11ed23c","fromNode":"2c35ae06e7e832e5","fromSide":"bottom","toNode":"0ef0934e318e092a","toSide":"top"}
 	]
 }
