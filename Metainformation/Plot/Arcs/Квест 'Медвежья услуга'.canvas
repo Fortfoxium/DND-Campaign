@@ -7,7 +7,7 @@
 		{"id":"4d0e9ad0ea62bcd0","type":"text","text":"# **Медведь**\n\n\n","x":1680,"y":840,"width":240,"height":80},
 		{"id":"03e4eff43c2be480","type":"text","text":"# **Наши герои!**","x":-560,"y":620,"width":250,"height":60},
 		{"id":"20612c9d998e4997","type":"file","file":"World/Worldbuilding/Regions/Герцогство Лискон Маа/Towns/Баронство Ашвинг/Библиотека Ашвинга.md","x":-1320,"y":1920,"width":400,"height":400},
-		{"id":"93a7fc1b477c3c19","type":"file","file":"World/Characters/NPC/Греп.md","x":-3280,"y":520,"width":400,"height":400},
+		{"id":"93a7fc1b477c3c19","type":"file","file":"World/Characters/NPC/Спутники/Греп.md","x":-3280,"y":520,"width":400,"height":400},
 		{"id":"defc296037c3bdaa","type":"file","file":"World/Characters/NPC/Парицио Бертоль.md","x":-2600,"y":250,"width":400,"height":400},
 		{"id":"37f7627cfd0a914f","type":"file","file":"World/Characters/NPC/Мартин.md","x":840,"y":-1720,"width":400,"height":400},
 		{"id":"fb8d2b04dd29fe8f","type":"file","file":"World/Characters/NPC/Тортуз Манский.md","x":1520,"y":-1360,"width":400,"height":400},
