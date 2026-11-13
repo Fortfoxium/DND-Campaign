@@ -1,0 +1,22 @@
+{
+	"nodes":[
+		{"id":"f65f3ce099e42c71","type":"text","text":"Отец Даниэлы должник герцогу Атуру унд цу Вельфу","x":-1100,"y":-460,"width":250,"height":92},
+		{"id":"54a3c347459af22b","type":"text","text":"Младший сын барона просит выдать замуж за себя Даниэлу","x":-800,"y":-452,"width":250,"height":77},
+		{"id":"500048a75657eaca","type":"text","text":"Даниэла и Маркус сбегают из поместья Ан Кармен","x":-520,"y":-443,"width":250,"height":60},
+		{"id":"dfa97ede9dd8a795","type":"text","text":"Даниэла отправляется в путь с Маркусом вместе с группой приключенцев в сторону своей бабушки, чтобы та помогла ей обрести независимость\n","x":-180,"y":-680,"width":250,"height":161},
+		{"id":"ddde7a1199394dd6","type":"text","text":"Элиас начал поиски своей дочери","x":-180,"y":-280,"width":250,"height":60},
+		{"id":"2a3275cdde1b1107","x":100,"y":-629,"width":250,"height":60,"type":"text","text":"Даниэла помогла баронству Ашвинг"},
+		{"id":"d7e1fcc75b7684dd","x":420,"y":-517,"width":250,"height":131,"type":"text","text":"Даниэла ярко засветилась в баронстве Ашвинг и теперь многие про неё знают "},
+		{"id":"92f6a9ea82f3a82e","x":760,"y":-330,"width":250,"height":160,"type":"text","text":"За Даниэлой отправили группу Наёмников, которые уже в Лискон Маа, они ищут её и готовы забрать её пойдя на риски, но не умирая за это дело"}
+	],
+	"edges":[
+		{"id":"4f332711bd8688f5","fromNode":"f65f3ce099e42c71","fromSide":"right","toNode":"54a3c347459af22b","toSide":"left"},
+		{"id":"9bde174d9fe8a0d5","fromNode":"54a3c347459af22b","fromSide":"right","toNode":"500048a75657eaca","toSide":"left"},
+		{"id":"7b1ee9b987268b83","fromNode":"500048a75657eaca","fromSide":"right","toNode":"dfa97ede9dd8a795","toSide":"left"},
+		{"id":"26698f941a276823","fromNode":"500048a75657eaca","fromSide":"right","toNode":"ddde7a1199394dd6","toSide":"left"},
+		{"id":"61111b596d03c21c","fromNode":"2a3275cdde1b1107","fromSide":"right","toNode":"d7e1fcc75b7684dd","toSide":"left"},
+		{"id":"1d85e5c531425ea8","fromNode":"dfa97ede9dd8a795","fromSide":"right","toNode":"2a3275cdde1b1107","toSide":"left"},
+		{"id":"f9431909076bd75e","fromNode":"ddde7a1199394dd6","fromSide":"right","toNode":"92f6a9ea82f3a82e","toSide":"left"},
+		{"id":"b4c430eae9d03391","fromNode":"d7e1fcc75b7684dd","fromSide":"right","toNode":"92f6a9ea82f3a82e","toSide":"left"}
+	]
+}
