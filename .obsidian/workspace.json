@@ -8,23 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "4e044ac561266f74",
-            "type": "leaf",
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Metainformation/Plot/Arcs/Путь Фенриса.canvas",
-                "viewState": {
-                  "x": 556.2541043655184,
-                  "y": -269.09921049894876,
-                  "zoom": -0.3333333333333333
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Путь Фенриса"
-            }
-          },
-          {
             "id": "79f0ccea1aadcf3d",
             "type": "leaf",
             "state": {
@@ -42,17 +25,16 @@
             "id": "f20a2e82fa79c2cd",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "Metainformation/Plot/Arcs/Путь Каэля.md",
-                "mode": "source",
-                "source": false
+                "file": "Metainformation/Content/Герб Лискон Маа.png"
               },
-              "icon": "lucide-file",
-              "title": "Путь Каэля"
+              "icon": "lucide-image",
+              "title": "Герб Лискон Маа"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -219,37 +201,40 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "4e044ac561266f74",
+  "active": "f20a2e82fa79c2cd",
   "lastOpenFiles": [
-    "Metainformation/Plot/Arcs/Арка Даниэлы.canvas",
-    "Metainformation/Plot/Arcs/Путь Фенриса.canvas",
-    "Metainformation/Plot/Arcs/Арка Каэля.canvas",
-    "Metainformation/Plot/Arcs/Греп.md",
-    "Metainformation/Plot/Arcs/Квест 'Медвежья услуга'.canvas",
-    "Metainformation/Plot/Quests/Медвежья услуга.md",
-    "Metainformation/Plot/Arcs/Путь Даниэлы.md",
-    "Metainformation/Plot/Arcs/Путь Каэля.md",
-    "Metainformation/Plot/Arcs/Путь Ульфгара.md",
-    "Metainformation/Plot/Arcs/Путь Фенриса.md",
-    "Metainformation/Plot/Arcs/Путь Хунвальда.md",
-    "Metainformation/Plot/Arcs/Путь Шина.md",
+    "Metainformation/Content/Pasted image 20261007133025.png",
+    "Metainformation/Content/Герб церкви Артеи.png",
+    "Metainformation/Content/Герб Лискон Маа.png",
+    "Metainformation/Content/Замок Ашвинга.png",
+    "Metainformation/Content/Зеркальное озеро ДНД.png",
+    "Metainformation/Content/Герб семьи Люме.png",
+    "Metainformation/Content/Герб 'Истинных сынов Ульдара'.png",
+    "Metainformation/Content/Герб банды кровавых топров.png",
+    "Metainformation/Content/Герб государства Луридонское объединение великих земель.png",
+    "Metainformation/Content/Герб Кареллонского Архива.png",
     "Metainformation/Plot/Arcs/Раздатки.md",
-    "Metainformation/Plot/Arcs/Сюжет.canvas",
     "Metainformation/Plot/Arcs/Сюжет.md",
+    "Metainformation/Plot/Arcs/Путь Хунвальда.md",
+    "Metainformation/Plot/Arcs/Путь Фенриса.md",
+    "Metainformation/Plot/Arcs/Путь Ульфгара.md",
+    "Metainformation/Plot/Arcs/Путь Каэля.md",
+    "Metainformation/Plot/Arcs/Путь Даниэлы.md",
+    "Metainformation/Plot/Arcs/Квест 'Медвежья услуга'.canvas",
+    "Metainformation/Plot/Arcs/Арка Фенриса.canvas",
+    "Metainformation/Plot/Quests/Медвежья услуга.md",
+    "Metainformation/Plot/Arcs/Сюжет.canvas",
+    "Metainformation/Plot/Arcs/Арка Хунвальда.canvas",
+    "Metainformation/Plot/Arcs/Арка Шина.canvas",
+    "Metainformation/Plot/Arcs/Арка Даниэлы.canvas",
+    "Metainformation/Plot/Arcs/Арка Каэля.canvas",
+    "Metainformation/Content/карта синесбора.png",
+    "Metainformation/Plot/Arcs/Путь Шина.md",
     "Metainformation/Plot/Arcs/Без названия.md",
+    "Metainformation/Plot/Arcs/Греп.md",
     "Metainformation/Plot/Arcs/Арка Каэля.md",
     "World/Characters/Players/Даниэ́ла До́рре Ли́ррен Лю́ме ан Лиско́н.md",
-    "Metainformation/Content/Pasted image 20261007133025.png",
-    "Metainformation/Content/Pasted image 20261006154437.png",
-    "Metainformation/Content/Pasted image 20261001233923.png",
-    "Metainformation/Content/Pasted image 20260813114115.png",
-    "Metainformation/Content/Pasted image 20260727115419.png",
-    "Metainformation/Content/Зеркальное озеро ДНД.png",
-    "Metainformation/Content/Замок Ашвинга.png",
     "Metainformation/Content/Шутки для НПС.md",
-    "Metainformation/Content/Герб семьи Люме.png",
-    "Metainformation/Content/Герб церкви Артеи.png",
-    "Metainformation/Content/Герб 'Истинных сынов Ульдара'.png",
     "World/Worldbuilding/Factions/Государство Луридонское объединение великих земель.md",
     "World/Characters/NPC/Герцог Сигизмунд Вельф.md",
     "World/Characters/Players/Каэль.md",
